@@ -1,0 +1,79 @@
+<div class="container-fluid p-4">
+
+    <div class="bg-white rounded p-5">
+
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <div>
+                <h2 class="text-primary">Cadastrar funcionário</h2>
+                <p class="fs-4">
+                    Preencha os dados para cadastrar um novo funcionário
+                </p>
+            </div>
+        </div>
+
+        <hr>
+
+        <div class="bg-white rounded p-4">
+
+            <form>
+
+                <div class="row mb-4">
+
+                    <div class="col-md-6">
+                        <label class="form-label fw-bold">Nome</label>
+                        <input type="text"
+                               class="form-control"
+                               placeholder="Digite o nome completo">
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label fw-bold">Cargo</label>
+                        <select class="form-select">
+                            <option selected disabled>Selecione o cargo</option>
+                            <option>Administrador</option>
+                            <option>Funcionário</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="row mb-4">
+
+                    <div class="col-md-6">
+                        <label class="form-label fw-bold">Email</label>
+                        <input type="email"
+                               class="form-control"
+                               placeholder="Digite o email">
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label fw-bold">Telefone</label>
+                        <input type="tel"
+                               class="form-control"
+                               placeholder="(00) 00000-0000">
+                    </div>
+
+                </div>
+
+                <div class="d-flex justify-content-end gap-3 mt-4">
+
+                    <button type="button" class="btn btn-light">
+                        <ion-icon name="close-outline"></ion-icon>
+                        Cancelar
+                    </button>
+
+                    <button type="submit"
+                            class="btn btn-primary px-4">
+                        <ion-icon name="save-outline"></ion-icon>
+                        Salvar
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>

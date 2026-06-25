@@ -1,0 +1,169 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  font-family: Arial, sans-serif;
+}
+
+.navbar-sistema {
+    background-color: #003399;
+}
+
+.navbar-sistema .nav-link {
+    color: white !important;
+}
+
+.nav-link ion-icon {
+    font-size: 22px;
+}
+
+.btn ion-icon {
+    font-size: 18px;
+}
+
+.btn-outline-light {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.fundo-tela-login{
+  background-image: url("../assets/img/imagemfundo.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+  margin: 0;
+  padding: 0;
+}
+
+.painel {
+  width: 340px;
+  height: 100vh;
+  background: rgba(90, 90, 90, 0.55);
+  backdrop-filter: blur(2px);
+  padding: 35px;
+}
+
+.logo {
+  width: 130px;
+  height: 85px;
+  background: #2b2114;
+  margin: 0 auto;
+  font-size: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.painel .form-control {
+  border-radius: 0;
+}
+
+.painel .btn {
+  border-radius: 0;
+}
+
+#mensagem {
+  color: white;
+}
+
+.mensagem-bem-vindo {
+  padding: 20px;
+  margin-bottom: 2px;
+}
+
+.mensagem-admin-home {
+  color: #2d5cff;
+  font-weight: 700;
+}
+
+.pergunta-mensagem-bem-vindo {
+  font-size: 1.5rem;
+}
+
+.botaos-home button {
+  width: 320px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 12px;
+  padding-left: 20px;
+  font-size: 1.3rem;
+  font-weight: 500;
+  border-radius: 12px;
+}
+
+.titulo-botao-home {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.descricao-botao-home {
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+.botaos-home ion-icon {
+  font-size: 1.8rem;
+  min-width: 35px;
+  display: flex;
+  justify-content: center;
+}
+
+.container-home {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.cards-informativo-cima {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+  margin-top: 0;
+}
+
+.card-cima img {
+  padding: 8px;
+  max-width: 380px; 
+  width: 100%;    
+  height: auto;
+}
+
+.mapa-home img {
+  width: 100%;
+  max-width: 800px;
+  height: auto;
+}
+
+.opcoes-localizacao {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.opcoes-localizacao input[type="radio"] {
+    display: none;
+}
+
+.btn-localizacao {
+    flex: 1;
+    text-align: center;
+    padding: 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 12px;
+    background-color: #fff;
+}
+
+.opcoes-localizacao input[type="radio"]:checked + .btn-localizacao {
+    border: 2px solid #000;
+}
